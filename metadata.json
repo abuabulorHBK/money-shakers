@@ -1,0 +1,5 @@
+{
+  "name": "Mone Shaker",
+  "description": "An application to track incoming school payments from parents, featuring AI-powered receipt scanning, financial summaries, and data visualization. It is designed to integrate with n8n for workflow automation with Google Sheets.",
+  "requestFramePermissions": []
+}
